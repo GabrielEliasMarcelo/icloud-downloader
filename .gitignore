@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Claude
+.claude/
+
+# Credenciais e tokens
+credentials.json
+token_*.pickle
+*.pickle
+
+# Senhas e configurações privadas
+config.json
+secrets.json
+
+# iCloud
+.icloudpd/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
